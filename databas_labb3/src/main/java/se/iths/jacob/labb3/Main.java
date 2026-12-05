@@ -24,16 +24,16 @@ public class Main {
 
             switch (choice) {
                 case "1":
-                    System.out.print("Förnamn: ");
+                    IO.println("Förnamn: ");
                     String firstName = IO.readln();
 
-                    System.out.print("Efternamn: ");
+                    IO.println("Efternamn: ");
                     String lastName = IO.readln();
 
-                    System.out.print("Inkomst (t.ex. 38500.0): ");
+                    IO.println("Inkomst (t.ex. 38500.0): ");
                     double income = Double.parseDouble(IO.readln());
 
-                    System.out.print("Födelsedatum (ÅÅÅÅ-MM-DD): ");
+                    IO.println("Födelsedatum (ÅÅÅÅ-MM-DD): ");
                     LocalDate dob = LocalDate.parse(IO.readln());
 
                     savePerson(firstName, lastName, income, dob);
