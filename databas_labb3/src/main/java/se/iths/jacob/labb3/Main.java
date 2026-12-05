@@ -37,12 +37,12 @@ public class Main {
                     LocalDate dob = LocalDate.parse(IO.readln());
 
                     savePerson(firstName, lastName, income, dob);
-                    System.out.println("Personen har sparats!");
+                    IO.println("Personen har sparats!");
                     break;
                 case "2":
                     List<Person> persons = getAllPersons();
                     for (Person person : persons) {
-                        System.out.println(person);
+                        IO.println(person);
                     }
                     break;
 
@@ -53,11 +53,11 @@ public class Main {
                     break;
                 case "4":
                     running = false;
-                    System.out.println("Avslutar applikationen...");
+                    IO.println("Avslutar applikationen...");
                     break;
 
                 default:
-                    System.out.println("Ogiltigt val, försök igen.");
+                    IO.println("Ogiltigt val, försök igen.");
             }
             if (running) {
                 IO.println("Tryck Enter för att fortsätta: ");
@@ -120,9 +120,9 @@ public class Main {
 
             int rowsDeleted = stmt.executeUpdate();
             if (rowsDeleted > 0) {
-                System.out.println("Personen med ID " + id + " har tagits bort!");
+                IO.println("Personen med ID " + id + " har tagits bort!");
             } else {
-                System.out.println("Ingen person hittades med ID " + id + ".");
+                IO.println("Ingen person hittades med ID " + id + ".");
             }
 
         } catch (SQLException e) {
